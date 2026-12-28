@@ -60,7 +60,7 @@ def page(site, title, desc, body, depth, og_image=None, og_path="", extra_head="
 <main>
 {body}
 </main>
-<footer class="foot"><nav>{links}</nav><p>&copy; {e(site['title'])}</p></footer>
+<footer class="foot"><nav><a href="{up}what-i-use/index.html">What I use</a> {links}</nav><p>&copy; {e(site['title'])}</p></footer>
 </body>
 </html>
 """
@@ -105,6 +105,28 @@ def episode_page(site, ep):
                 og_image=img, og_path=f"episodes/{ep['slug']}/", extra_head=extra)
 
 
+def gear_page(site, gear):
+    any_link = any(i.get("link") for g in gear["groups"] for i in g["items"])
+    groups = []
+    for g in gear["groups"]:
+        items = []
+        for i in g["items"]:
+            btn = (f'<a class="btn" href="{e(i["link"])}" rel="sponsored noopener">See it</a>' if i.get("link") else "")
+            items.append(f'<li class="gear-item"><span class="gear-name">{e(i["name"])}</span>'
+                         f'<span class="gear-note">{e(i["note"])}</span>{btn}</li>')
+        groups.append(f'<section><h2>{e(g["name"])}</h2><ul class="gear">{"".join(items)}</ul></section>')
+    disc = f'<p class="note disclosure">{e(gear["disclosure"])}</p>' if any_link else ""
+    body = f"""<article class="recipe">
+<p class="kicker">Exhibit A</p>
+<h1>{e(gear['title'])}</h1>
+<p class="lede">{e(gear['intro'])}</p>
+{disc}
+{''.join(groups)}
+<p class="back"><a href="../index.html">&larr; All episodes</a></p>
+</article>"""
+    return page(site, f"{gear['title']} | {site['title']}", gear["intro"], body, 1, og_path="what-i-use/")
+
+
 def home_page(site, eps):
     cards = "".join(f"""<li class="card"><a href="episodes/{e(ep['slug'])}/index.html">
 <img src="episodes/{e(ep['slug'])}/{e(ep['image'])}" alt="{e(ep['image_alt'])}" width="1200" height="675" loading="lazy">
@@ -135,6 +157,11 @@ def main():
         (d / "index.html").write_text(episode_page(site, ep))
         shutil.copy(CONTENT / "episodes" / ep["image"], d / ep["image"])
     (ROOT / "index.html").write_text(home_page(site, eps))
+    gear_file = CONTENT / "gear.json"
+    if gear_file.exists():
+        d = ROOT / "what-i-use"
+        d.mkdir(exist_ok=True)
+        (d / "index.html").write_text(gear_page(site, json.loads(gear_file.read_text())))
     base = site.get("base_url", "").rstrip("/")
     home = (base + "/") if base else "/"
     # 404.html is served at any missing path, so it needs absolute links.
@@ -142,6 +169,8 @@ def main():
         f'<section class="intro"><h1>Not found</h1><p><a href="{e(home)}">Go to the recipes</a></p></section>', 0, up=home))
     if base:
         urls = [base + "/"] + [f"{base}/episodes/{ep['slug']}/" for ep in eps]
+        if (CONTENT / "gear.json").exists():
+            urls.append(f"{base}/what-i-use/")
         (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"built {len(eps)} episode(s)")

@@ -1,0 +1,32 @@
+{
+  "title": "What I Use",
+  "intro": "Everything on this page I bought with my own money and use at home. Nobody paid to be here. If a link earns me a small commission, it costs you nothing extra.",
+  "disclosure": "Some links on this page are affiliate links. As an Amazon Associate I earn from qualifying purchases.",
+  "groups": [
+    {"name": "Pans", "items": [
+      {"name": "KEAWELL K3 tri-ply 4 qt sauté pan with lid", "note": "Stainless, fully clad and oven safe, with high sides for pan sauces and anything that needs room to toss.", "link": ""},
+      {"name": "SENSARTE ceramic nonstick frying pan with lid", "note": "PFAS-free ceramic nonstick for eggs and delicate fish, where stainless would stick.", "link": ""}
+    ]},
+    {"name": "Knives", "items": [
+      {"name": "imarku 7 inch Nakiri knife", "note": "A flat-edged vegetable knife that makes quick work of onions, carrots and peppers.", "link": ""},
+      {"name": "Huusk bird's beak paring knife", "note": "A small curved blade for trimming snow peas, peeling and coring.", "link": ""}
+    ]},
+    {"name": "Tools", "items": [
+      {"name": "Stainless steel ginger grater with sauce dish", "note": "Grates ginger and garlic to a paste and catches the juice in the dish underneath.", "link": ""},
+      {"name": "CXINYI 16 oz olive oil sprayer and pourer", "note": "Mists a thin coat or pours a real glug, from one green glass bottle.", "link": ""},
+      {"name": "Baderke skinny spurtles, acacia, 2 pack", "note": "Long thin wooden stirrers that reach the corners of a pot without scratching it.", "link": ""},
+      {"name": "NLUS kitchen aprons, 2 pack", "note": "The striped aprons you see on the show, with two front pockets.", "link": ""}
+    ]},
+    {"name": "Serving", "items": [
+      {"name": "MALACASA 60 oz white ceramic bowls, set of 4", "note": "Big, deep bowls for soup, ramen, pasta and salad. Microwave and dishwasher safe.", "link": ""}
+    ]},
+    {"name": "Around the house", "items": [
+      {"name": "Scotch-Brite Zero Scratch scrub sponges", "note": "Safe on the nonstick pan, so it stays nonstick.", "link": ""},
+      {"name": "Nespresso Vertuo Melozio pods", "note": "The everyday medium roast in our Vertuo machine.", "link": ""}
+    ]},
+    {"name": "For the pets", "items": [
+      {"name": "Redbarn Bully Slices dog treats", "note": "Long-lasting chews the dog works on for a while.", "link": ""},
+      {"name": "ZuPreem Smart Selects for macaws and cockatoos", "note": "Pellet and seed blend for our big bird.", "link": ""}
+    ]}
+  ]
+}

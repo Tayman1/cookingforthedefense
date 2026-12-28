@@ -32,5 +32,10 @@ li{margin:.25rem 0}
 .back{margin-top:2rem}
 .foot{border-top:1px solid var(--line);text-align:center;padding:1.5rem 1rem;color:var(--muted);font-size:.9rem}
 .foot nav a{margin:0 .6rem;font-weight:600}
+.gear{list-style:none;padding:0}
+.gear-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0}
+.gear-name{display:block;font-weight:700}
+.gear-note{display:block;color:var(--muted);font-size:.95rem}
+.disclosure{border-left:3px solid var(--gold);padding-left:.6rem}
 @media (min-width:700px){h1{font-size:2.5rem}.cards{grid-template-columns:1fr 1fr}}
 @media print{.top,.foot,.watch,.back,.hero{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}}
