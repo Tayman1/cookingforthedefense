@@ -111,7 +111,7 @@ def gear_page(site, gear):
     for g in gear["groups"]:
         items = []
         for i in g["items"]:
-            btn = (f'<a class="btn" href="{e(i["link"])}" rel="sponsored noopener">See it</a>' if i.get("link") else "")
+            btn = (f'<a class="btn" href="{e(i["link"])}" rel="sponsored noopener">{e(i.get("link_label", "See it"))}</a>' if i.get("link") else "")
             items.append(f'<li class="gear-item"><span class="gear-name">{e(i["name"])}</span>'
                          f'<span class="gear-note">{e(i["note"])}</span>{btn}</li>')
         groups.append(f'<section><h2>{e(g["name"])}</h2><ul class="gear">{"".join(items)}</ul></section>')
