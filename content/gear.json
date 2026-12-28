@@ -9,14 +9,17 @@
         {
           "name": "KEAWELL K3 tri-ply 4 qt sauté pan with lid",
           "note": "Stainless, fully clad and oven safe, with high sides for pan sauces and anything that needs room to toss.",
-          "link": ""
+          "link": "",
+          "image": ""
         },
         {
           "name": "SENSARTE ceramic nonstick frying pan with lid",
           "note": "PFAS-free ceramic nonstick for eggs and delicate fish, where stainless would stick.",
-          "link": ""
+          "link": "",
+          "image": ""
         }
-      ]
+      ],
+      "icon": "pan"
     },
     {
       "name": "Knives",
@@ -25,14 +28,17 @@
           "name": "imarku 7 inch Nakiri knife",
           "note": "A flat-edged vegetable knife that makes quick work of onions, carrots and peppers.",
           "link": "https://imarku.net?sca_ref=13040111.rUewz6iWOQXQgQmi",
-          "link_label": "Shop imarku"
+          "link_label": "Shop imarku",
+          "image": ""
         },
         {
           "name": "Huusk bird's beak paring knife",
           "note": "A small curved blade for trimming snow peas, peeling and coring.",
-          "link": ""
+          "link": "",
+          "image": ""
         }
-      ]
+      ],
+      "icon": "knife"
     },
     {
       "name": "Tools",
@@ -40,24 +46,31 @@
         {
           "name": "Stainless steel ginger grater with sauce dish",
           "note": "Grates ginger and garlic to a paste and catches the juice in the dish underneath.",
-          "link": ""
+          "link": "",
+          "image": "ginger-grater.jpg",
+          "image_alt": "The ginger grater on the cutting board in Episode 1",
+          "seen_in": "Seen in Episode 1"
         },
         {
           "name": "CXINYI 16 oz olive oil sprayer and pourer",
           "note": "Mists a thin coat or pours a real glug, from one green glass bottle.",
-          "link": ""
+          "link": "",
+          "image": ""
         },
         {
           "name": "Baderke skinny spurtles, acacia, 2 pack",
           "note": "Long thin wooden stirrers that reach the corners of a pot without scratching it.",
-          "link": ""
+          "link": "",
+          "image": ""
         },
         {
           "name": "NLUS kitchen aprons, 2 pack",
           "note": "The striped aprons you see on the show, with two front pockets.",
-          "link": ""
+          "link": "",
+          "image": ""
         }
-      ]
+      ],
+      "icon": "tool"
     },
     {
       "name": "Serving",
@@ -65,9 +78,11 @@
         {
           "name": "MALACASA 60 oz white ceramic bowls, set of 4",
           "note": "Big, deep bowls for soup, ramen, pasta and salad. Microwave and dishwasher safe.",
-          "link": ""
+          "link": "",
+          "image": ""
         }
-      ]
+      ],
+      "icon": "bowl"
     },
     {
       "name": "Around the house",
@@ -75,14 +90,17 @@
         {
           "name": "Scotch-Brite Zero Scratch scrub sponges",
           "note": "Safe on the nonstick pan, so it stays nonstick.",
-          "link": ""
+          "link": "",
+          "image": ""
         },
         {
           "name": "Nespresso Vertuo Melozio pods",
           "note": "The everyday medium roast in our Vertuo machine.",
-          "link": ""
+          "link": "",
+          "image": ""
         }
-      ]
+      ],
+      "icon": "home"
     },
     {
       "name": "For the pets",
@@ -90,14 +108,17 @@
         {
           "name": "Redbarn Bully Slices dog treats",
           "note": "Long-lasting chews the dog works on for a while.",
-          "link": ""
+          "link": "",
+          "image": ""
         },
         {
           "name": "ZuPreem Smart Selects for macaws and cockatoos",
           "note": "Pellet and seed blend for our big bird.",
-          "link": ""
+          "link": "",
+          "image": ""
         }
-      ]
+      ],
+      "icon": "paw"
     }
   ]
 }

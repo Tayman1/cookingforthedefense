@@ -105,26 +105,53 @@ def episode_page(site, ep):
                 og_image=img, og_path=f"episodes/{ep['slug']}/", extra_head=extra)
 
 
+ICONS = {
+    "pan": '<circle cx="26" cy="34" r="16"/><path d="M42 34h18"/><circle cx="26" cy="34" r="10"/>',
+    "knife": '<path d="M8 40c14-2 30-12 40-24l4 4C44 32 26 42 8 40z"/><path d="M50 18l8-8"/>',
+    "tool": '<path d="M20 8v20"/><path d="M14 8v12a6 6 0 0012 0V8"/><path d="M20 28v28"/><path d="M44 8c-6 6-6 16 0 20v28"/>',
+    "bowl": '<path d="M8 28h48c0 14-10 22-24 22S8 42 8 28z"/><path d="M22 56h20"/>',
+    "home": '<path d="M12 22h30v18a10 10 0 01-10 10h-10a10 10 0 01-10-10z"/><path d="M42 26h4a6 6 0 010 12h-4"/><path d="M20 8c-2 4 2 6 0 10M30 8c-2 4 2 6 0 10"/>',
+    "paw": '<circle cx="32" cy="40" r="10"/><circle cx="16" cy="26" r="5"/><circle cx="26" cy="16" r="5"/><circle cx="38" cy="16" r="5"/><circle cx="48" cy="26" r="5"/>',
+}
+
+
 def gear_page(site, gear):
     any_link = any(i.get("link") for g in gear["groups"] for i in g["items"])
-    groups = []
+    nav = "".join(f'<a href="#{slugify(g["name"])}">{e(g["name"])}</a>' for g in gear["groups"])
+    sections = []
     for g in gear["groups"]:
-        items = []
+        cards = []
         for i in g["items"]:
-            btn = (f'<a class="btn" href="{e(i["link"])}" rel="sponsored noopener">{e(i.get("link_label", "See it"))}</a>' if i.get("link") else "")
-            items.append(f'<li class="gear-item"><span class="gear-name">{e(i["name"])}</span>'
-                         f'<span class="gear-note">{e(i["note"])}</span>{btn}</li>')
-        groups.append(f'<section><h2>{e(g["name"])}</h2><ul class="gear">{"".join(items)}</ul></section>')
-    disc = f'<p class="note disclosure">{e(gear["disclosure"])}</p>' if any_link else ""
-    body = f"""<article class="recipe">
+            if i.get("image"):
+                seen = f'<span class="shelf-badge">{e(i["seen_in"])}</span>' if i.get("seen_in") else ""
+                pic = (f'<div class="shelf-pic"><img src="{e(i["image"])}" alt="{e(i.get("image_alt", i["name"]))}" '
+                       f'width="600" height="450" loading="lazy">{seen}</div>')
+            else:
+                pic = (f'<div class="shelf-pic shelf-ph" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64">'
+                       f'{ICONS.get(g.get("icon", ""), "")}</svg></div>')
+            btn = (f'<a class="shelf-btn" href="{e(i["link"])}" rel="sponsored noopener">{e(i.get("link_label", "See it"))}</a>'
+                   if i.get("link") else "")
+            cards.append(f'<li class="shelf-card">{pic}<div class="shelf-body"><h3>{e(i["name"])}</h3>'
+                         f'<p>{e(i["note"])}</p>{btn}</div></li>')
+        sections.append(f'<section class="shelf-group" id="{slugify(g["name"])}"><h2>{e(g["name"])}</h2>'
+                        f'<ul class="shelf">{"".join(cards)}</ul></section>')
+    disc = f'<p class="disclosure">{e(gear["disclosure"])}</p>' if any_link else ""
+    body = f"""<article class="gear-page">
+<header class="shelf-head">
 <p class="kicker">Exhibit A</p>
 <h1>{e(gear['title'])}</h1>
 <p class="lede">{e(gear['intro'])}</p>
 {disc}
-{''.join(groups)}
+<nav class="shelf-nav" aria-label="Categories">{nav}</nav>
+</header>
+{''.join(sections)}
 <p class="back"><a href="../index.html">&larr; All episodes</a></p>
 </article>"""
     return page(site, f"{gear['title']} | {site['title']}", gear["intro"], body, 1, og_path="what-i-use/")
+
+
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
 def home_page(site, eps):
@@ -161,7 +188,14 @@ def main():
     if gear_file.exists():
         d = ROOT / "what-i-use"
         d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(gear_page(site, json.loads(gear_file.read_text())))
+        gear = json.loads(gear_file.read_text())
+        for grp in gear["groups"]:
+            for it in grp["items"]:
+                if it.get("image"):
+                    if not re.fullmatch(r"[a-z0-9-]+\.(jpg|png|webp)", it["image"]):
+                        raise SystemExit(f"bad image name: {it['image']}")
+                    shutil.copy(CONTENT / "gear" / it["image"], d / it["image"])
+        (d / "index.html").write_text(gear_page(site, gear))
     base = site.get("base_url", "").rstrip("/")
     home = (base + "/") if base else "/"
     # 404.html is served at any missing path, so it needs absolute links.
