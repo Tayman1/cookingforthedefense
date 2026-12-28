@@ -1,0 +1,36 @@
+:root{--ink:#1d2433;--paper:#fbf8f2;--muted:#5b6170;--gold:#f2b705;--red:#b3202c;--line:#e6e0d4;--card:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--red)}
+img{max-width:100%;height:auto;display:block}
+.top{background:var(--ink);padding:.8rem 1.1rem;border-bottom:4px solid var(--gold)}
+.brand{color:#fff;text-decoration:none;font:700 1.05rem/1.2 Georgia,"Times New Roman",serif;letter-spacing:.06em;text-transform:uppercase}
+main{max-width:720px;margin:0 auto;padding:1.25rem 1.1rem 2.5rem}
+h1{font:700 2rem/1.15 Georgia,"Times New Roman",serif;margin:.2rem 0 .9rem}
+h2{font:700 1.35rem/1.2 Georgia,"Times New Roman",serif;margin:2rem 0 .6rem;padding-bottom:.3rem;border-bottom:2px solid var(--line)}
+h3{font-size:1rem;margin:1.2rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.kicker{display:block;margin:0;color:var(--red);font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+.lede{font-size:1.08rem}
+.meta{font-weight:600;margin:.4rem 0 0}
+.note{color:var(--muted);font-size:.92rem;margin:.2rem 0 0}
+.est{color:var(--red);font-weight:700;cursor:help}
+.hero{border-radius:10px;margin:0 0 1rem}
+ul,ol{padding-left:1.3rem;margin:.3rem 0}
+li{margin:.25rem 0}
+.steps li{margin:.7rem 0;padding-left:.2rem}
+.steps li::marker{font-weight:700;color:var(--red)}
+.btn{display:inline-block;margin:.35rem .5rem .35rem 0;padding:.65rem 1rem;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn:hover,.btn:focus{background:var(--red)}
+.links{margin:.6rem 0 0}
+.cards{list-style:none;padding:0;display:grid;gap:1rem}
+.card a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none}
+.card img{width:100%}
+.card .kicker{padding:.8rem 1rem 0}
+.card-title{display:block;padding:0 1rem;font:700 1.25rem/1.25 Georgia,"Times New Roman",serif}
+.card-sum{display:block;padding:.3rem 1rem 1rem;color:var(--muted);font-size:.95rem}
+.back{margin-top:2rem}
+.foot{border-top:1px solid var(--line);text-align:center;padding:1.5rem 1rem;color:var(--muted);font-size:.9rem}
+.foot nav a{margin:0 .6rem;font-weight:600}
+@media (min-width:700px){h1{font-size:2.5rem}.cards{grid-template-columns:1fr 1fr}}
+@media print{.top,.foot,.watch,.back,.hero{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}}

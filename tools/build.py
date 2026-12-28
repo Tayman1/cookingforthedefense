@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Build the Cooking for the Defense site.
+
+Reads content/site.json and every content/episodes/*.json, writes plain HTML
+into the repo root (index.html, episodes/<slug>/index.html, 404.html).
+Adding an episode = drop <slug>.json (+ <slug>.jpg) in content/episodes/ and
+run:  python3 tools/build.py
+"""
+import json, shutil, html, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+e = html.escape
+
+
+def load():
+    site = json.loads((CONTENT / "site.json").read_text())
+    eps = [json.loads(p.read_text()) for p in sorted((CONTENT / "episodes").glob("*.json"))]
+    eps.sort(key=lambda x: x["number"], reverse=True)
+    return site, eps
+
+
+def fmt_item(text):
+    # Mark estimated amounts (the "*") with a small, explained marker.
+    return e(text).replace("*", '<span class="est" title="Estimate from the video">*</span>')
+
+
+def page(site, title, desc, body, depth, og_image=None, og_path="", extra_head="", up=None):
+    base = site.get("base_url", "").rstrip("/")
+    if up is None:
+        up = "../" * depth
+    og = ""
+    if base:
+        og += f'<link rel="canonical" href="{e(base + "/" + og_path)}">\n'
+        og += f'<meta property="og:url" content="{e(base + "/" + og_path)}">\n'
+        if og_image:
+            og += f'<meta property="og:image" content="{e(base + "/" + og_image)}">\n'
+            og += '<meta name="twitter:card" content="summary_large_image">\n'
+    links = " ".join(f'<a href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a>' for l in site["links"])
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{e(site['title'])}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+{og}<meta name="theme-color" content="#1d2433">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{up}assets/style.css">
+{extra_head}</head>
+<body>
+<header class="top"><a class="brand" href="{up}index.html">Cooking for the Defense</a></header>
+<main>
+{body}
+</main>
+<footer class="foot"><nav>{links}</nav><p>&copy; {e(site['title'])}</p></footer>
+</body>
+</html>
+"""
+
+
+def episode_page(site, ep):
+    groups = []
+    for g in ep["ingredient_groups"]:
+        head = f'<h3>{e(g["name"])}</h3>' if g["name"] else ""
+        items = "".join(f"<li>{fmt_item(i)}</li>" for i in g["items"])
+        groups.append(f"{head}<ul>{items}</ul>")
+    steps = "".join(f"<li>{e(s)}</li>" for s in ep["steps"])
+    watch = "".join(f'<a class="btn" href="{e(w["url"])}" rel="noopener">{e(w["label"])}</a>' for w in ep.get("watch", []))
+    note = f'<p class="note">{fmt_item(ep["note"])}</p>' if ep.get("note") else ""
+    img = f"episodes/{ep['slug']}/{ep['image']}"
+    body = f"""<article class="recipe">
+<p class="kicker">Episode {ep['number']} &middot; {e(ep.get('case_name', ''))}</p>
+<h1>{e(ep['title'])}</h1>
+<img class="hero" src="{e(ep['image'])}" alt="{e(ep['image_alt'])}" width="1200" height="675">
+<p class="lede">{e(site['tagline'])} {e(ep['intro'])}</p>
+<p class="meta">Serves {e(ep['serves'])}</p>
+{note}
+<section><h2>Ingredients</h2>{''.join(groups)}</section>
+<section><h2>Steps</h2><ol class="steps">{steps}</ol></section>
+<section class="watch"><h2>Watch the episode</h2><p>See the whole cook, and the verdict.</p>{watch}</section>
+<p class="back"><a href="../../index.html">&larr; All episodes</a></p>
+</article>"""
+    ld = {
+        "@context": "https://schema.org", "@type": "Recipe",
+        "name": ep["title"], "description": ep["summary"],
+        "recipeYield": f"{ep['serves']} servings",
+        "recipeIngredient": [i.replace("*", "") for g in ep["ingredient_groups"] for i in g["items"]],
+        "recipeInstructions": [{"@type": "HowToStep", "text": s} for s in ep["steps"]],
+        "keywords": ", ".join(ep.get("keywords", [])),
+        "datePublished": ep.get("date", ""),
+    }
+    base = site.get("base_url", "").rstrip("/")
+    if base:
+        ld["image"] = [f"{base}/{img}"]
+    extra = '<script type="application/ld+json">' + json.dumps(ld).replace("</", "<\\/") + "</script>\n"
+    return page(site, f"{ep['title']} | {site['title']} Ep. {ep['number']}", ep["summary"], body, 2,
+                og_image=img, og_path=f"episodes/{ep['slug']}/", extra_head=extra)
+
+
+def home_page(site, eps):
+    cards = "".join(f"""<li class="card"><a href="episodes/{e(ep['slug'])}/index.html">
+<img src="episodes/{e(ep['slug'])}/{e(ep['image'])}" alt="{e(ep['image_alt'])}" width="1200" height="675" loading="lazy">
+<span class="kicker">Episode {ep['number']}</span>
+<span class="card-title">{e(ep['title'])}</span>
+<span class="card-sum">{e(ep['summary'])}</span></a></li>""" for ep in eps)
+    links = "".join(f'<a class="btn" href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a>' for l in site["links"])
+    body = f"""<section class="intro">
+<h1>{e(site['title'])}</h1>
+<p class="lede">{e(site['tagline'])}</p>
+<div class="links">{links}</div>
+</section>
+<section><h2>Recipes</h2><ul class="cards">{cards}</ul></section>"""
+    og = f"episodes/{eps[0]['slug']}/{eps[0]['image']}" if eps else None
+    return page(site, site["title"], site["tagline"], body, 0, og_image=og, og_path="")
+
+
+def main():
+    site, eps = load()
+    out_eps = ROOT / "episodes"
+    if out_eps.exists():
+        shutil.rmtree(out_eps)
+    for ep in eps:
+        if not re.fullmatch(r"[a-z0-9-]+", ep["slug"]):
+            raise SystemExit(f"bad slug: {ep['slug']}")
+        d = out_eps / ep["slug"]
+        d.mkdir(parents=True)
+        (d / "index.html").write_text(episode_page(site, ep))
+        shutil.copy(CONTENT / "episodes" / ep["image"], d / ep["image"])
+    (ROOT / "index.html").write_text(home_page(site, eps))
+    base = site.get("base_url", "").rstrip("/")
+    home = (base + "/") if base else "/"
+    # 404.html is served at any missing path, so it needs absolute links.
+    (ROOT / "404.html").write_text(page(site, "Page not found", site["tagline"],
+        f'<section class="intro"><h1>Not found</h1><p><a href="{e(home)}">Go to the recipes</a></p></section>', 0, up=home))
+    if base:
+        urls = [base + "/"] + [f"{base}/episodes/{ep['slug']}/" for ep in eps]
+        (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+    print(f"built {len(eps)} episode(s)")
+
+
+if __name__ == "__main__":
+    main()

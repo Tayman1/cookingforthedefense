@@ -1,0 +1,62 @@
+{
+  "number": 1,
+  "slug": "ep01-chicken-stir-fry",
+  "title": "Chinese Chicken Stir Fry",
+  "case_name": "The Case Against Takeout",
+  "date": "2026-12-26",
+  "summary": "A weekday Chinese chicken stir fry with ginger, garlic, chilies, carrots, snow peas and broccoli.",
+  "intro": "This one is a weekday Chinese stir fry, and today's theme is gratitude: take your time, make every cut count, and remember that part of life is cooking for your loved ones.",
+  "image": "ep01-chicken-stir-fry.jpg",
+  "image_alt": "Chicken, snow peas, broccoli and peppers tossed in a hot wok",
+  "serves": "2",
+  "note": "Amounts marked * are estimates from the video.",
+  "ingredient_groups": [
+    {"name": "", "items": [
+      "2 cups* chicken, bite-size pieces",
+      "1 tbsp fresh ginger, grated",
+      "4 cloves* garlic, minced",
+      "2* small red chilies, seeds rinsed out, chopped fine",
+      "1 onion, cut in stir-fry pieces",
+      "2 carrots, crinkle cut",
+      "1 cup* bell pepper, diced",
+      "1 cup* snow peas, ends trimmed",
+      "2 cups* broccoli florets",
+      "1/2 cup* green onions, sliced",
+      "4 tbsp avocado oil (2 for the chicken, 2 for the vegetables)",
+      "Cooked rice, to serve"
+    ]},
+    {"name": "Chicken marinade", "items": [
+      "1 tbsp soy sauce",
+      "1 tsp cornstarch",
+      "1 tsp oil"
+    ]},
+    {"name": "Sauce", "items": [
+      "2 tbsp soy sauce",
+      "1 tbsp dark soy sauce",
+      "1 tbsp oyster sauce",
+      "1/2 tsp white pepper",
+      "1 tbsp honey (or 1 tsp sugar)",
+      "2 tsp cornstarch"
+    ]},
+    {"name": "To finish", "items": [
+      "1 tbsp Shaoxing wine",
+      "1/2 tsp sesame oil"
+    ]}
+  ],
+  "steps": [
+    "Ahead of time, toss the chicken with the marinade. Then prep everything else. Grate the ginger, mince the garlic, halve the chilies and rinse out the seeds, then chop them fine and add them to the ginger and garlic. Crinkle-cut the carrots so they soak up the sauce, and trim the snow peas. Stir the soy sauce, dark soy sauce, oyster sauce, white pepper, honey and starch together in a small bowl.",
+    "Bring a pot of water to a boil for the broccoli. Heat the wok on high until it's very hot, and turn the fan on high.",
+    "Add 2 tbsp oil and half the chicken. Let it sit and sear, no hurry, then add the rest. Cook until no pink is left and it has a little caramelization, then take it out.",
+    "Add 2 tbsp more oil and the ginger, garlic and chilies. Give them a quick mix until fragrant.",
+    "Add the vegetables, hardest first: onion, carrots, bell pepper, snow peas.",
+    "Blanch the broccoli in the boiling water for 1 to 2 minutes.",
+    "Put the chicken back in, then add the broccoli.",
+    "Stir the sauce again so the starch is mixed in, pour it in, then add the Shaoxing wine and sesame oil. Stir until the sauce bubbles and thickens.",
+    "Turn off the heat, mix in the green onions, and serve over rice."
+  ],
+  "watch": [
+    {"label": "Watch the short on TikTok", "url": "https://www.tiktok.com/@cftd2027/video/7723520759011855630"},
+    {"label": "Full episodes on YouTube", "url": "https://www.youtube.com/@cookingforthedefense"}
+  ],
+  "keywords": ["chicken stir fry", "chinese chicken stir fry", "weeknight dinner", "wok cooking"]
+}
