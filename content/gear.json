@@ -30,13 +30,15 @@
           "note": "A flat-edged vegetable knife that makes quick work of onions, carrots and peppers.",
           "link": "https://imarku.net?sca_ref=13040111.rUewz6iWOQXQgQmi",
           "link_label": "Shop imarku",
-          "image": ""
+          "image": "imarku-nakiri.jpg",
+          "image_alt": "The imarku Nakiri, at the top, beside a chef's knife on a cream plate"
         },
         {
           "name": "Huusk bird's beak paring knife",
           "note": "A small curved blade for trimming snow peas, peeling and coring.",
           "link": "",
-          "image": ""
+          "image": "huusk-paring-knife.jpg",
+          "image_alt": "The Huusk bird's beak paring knife on a cream plate"
         }
       ],
       "icon": "knife"
