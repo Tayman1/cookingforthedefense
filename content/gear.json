@@ -114,6 +114,13 @@
           "link": "",
           "image": "nuwave-bravo-xl.jpg",
           "image_alt": "The stainless NuWave Bravo XL air fryer and oven on a counter"
+        },
+        {
+          "name": "Cosori glass electric kettle, 1.7 L",
+          "note": "A glass kettle with water markings on the side, for tea and quick boiling water.",
+          "link": "",
+          "image": "cosori-glass-kettle.jpg",
+          "image_alt": "The Cosori glass electric kettle on a white counter"
         }
       ]
     },
@@ -127,6 +134,20 @@
           "link": "",
           "image": "shaoxing-cooking-wine.jpg",
           "image_alt": "A bottle of Shaoxing cooking wine with a red label"
+        },
+        {
+          "name": "Nutella hazelnut spread",
+          "note": "Ferrero's hazelnut spread with cocoa.",
+          "link": "",
+          "image": "nutella.jpg",
+          "image_alt": "A jar of Nutella on a black counter"
+        },
+        {
+          "name": "Gefen pitted green olives",
+          "note": "Pitted green olives in a can, ready for salads and snacks.",
+          "link": "",
+          "image": "gefen-green-olives.jpg",
+          "image_alt": "A can of Gefen pitted green olives on a black counter"
         }
       ]
     },
