@@ -109,7 +109,8 @@
           "name": "Nespresso Vertuo Melozio pods",
           "note": "The everyday medium roast in our Vertuo machine.",
           "link": "",
-          "image": ""
+          "image": "nespresso-melozio.jpg",
+          "image_alt": "A Melozio pod sleeve on top of the Nespresso Vertuo machine, with a tin of used Melozio pods beside it"
         }
       ],
       "icon": "home"
