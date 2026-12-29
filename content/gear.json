@@ -9,16 +9,18 @@
         {
           "name": "KEAWELL K3 tri-ply 4 qt sauté pan with lid",
           "note": "Stainless, fully clad and oven safe, with high sides for pan sauces and anything that needs room to toss.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B0F74SV2DN?tag=cookingfor01d-20",
           "image": "keawell-saute-pan.jpg",
-          "image_alt": "The KEAWELL stainless sauté pan with its lid on a marble counter"
+          "image_alt": "The KEAWELL stainless sauté pan with its lid on a marble counter",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "SENSARTE ceramic nonstick frying pan with lid",
           "note": "PFAS-free ceramic nonstick for eggs and delicate fish, where stainless would stick.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B0CXDPGNP9?tag=cookingfor01d-20",
           "image": "sensarte-pan.jpg",
-          "image_alt": "The cream SENSARTE nonstick pan with its glass lid on a marble counter"
+          "image_alt": "The cream SENSARTE nonstick pan with its glass lid on a marble counter",
+          "link_label": "Shop on Amazon"
         }
       ],
       "icon": "pan"
@@ -37,9 +39,10 @@
         {
           "name": "Huusk bird's beak paring knife",
           "note": "A small curved blade for trimming snow peas, peeling and coring.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B0GZBPG8WG?tag=cookingfor01d-20",
           "image": "huusk-paring-knife.jpg",
-          "image_alt": "The Huusk bird's beak paring knife on a cream plate"
+          "image_alt": "The Huusk bird's beak paring knife on a cream plate",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "imarku chef's knife",
@@ -66,21 +69,24 @@
         {
           "name": "CXINYI 16 oz olive oil sprayer and pourer",
           "note": "Mists a thin coat or pours a real glug, from one green glass bottle.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B0DBRCLGKP?tag=cookingfor01d-20",
           "image": "cxinyi-oil-sprayer.jpg",
-          "image_alt": "The green glass CXINYI oil sprayer with its black top"
+          "image_alt": "The green glass CXINYI oil sprayer with its black top",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "Baderke skinny spurtles, acacia, 2 pack",
           "note": "Long thin wooden stirrers that reach the corners of a pot without scratching it.",
-          "link": "",
-          "image": ""
+          "link": "https://www.amazon.com/dp/B0CZLH3V1J?tag=cookingfor01d-20",
+          "image": "",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "NLUS kitchen aprons, 2 pack",
           "note": "The striped aprons you see on the show, with two front pockets.",
-          "link": "",
-          "image": ""
+          "link": "https://www.amazon.com/dp/B08F79GXXM?tag=cookingfor01d-20",
+          "image": "",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "Kraus bamboo cutting board",
@@ -98,8 +104,9 @@
         {
           "name": "MALACASA 60 oz white ceramic bowls, set of 4",
           "note": "Big, deep bowls for soup, ramen, pasta and salad. Microwave and dishwasher safe.",
-          "link": "",
-          "image": ""
+          "link": "https://www.amazon.com/dp/B0DDTKLNLW?tag=cookingfor01d-20",
+          "image": "",
+          "link_label": "Shop on Amazon"
         }
       ],
       "icon": "bowl"
@@ -139,9 +146,10 @@
         {
           "name": "LG countertop microwave",
           "note": "A black and stainless microwave with sensor cook and sensor reheat buttons.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B0DWJLJHTN?tag=cookingfor01d-20",
           "image": "lg-microwave.jpg",
-          "image_alt": "The black and stainless LG microwave on a white counter"
+          "image_alt": "The black and stainless LG microwave on a white counter",
+          "link_label": "Shop on Amazon"
         }
       ]
     },
@@ -193,9 +201,10 @@
         {
           "name": "Nespresso Vertuo Melozio pods",
           "note": "The everyday medium roast in our Vertuo machine.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B0768N9N6M?tag=cookingfor01d-20",
           "image": "nespresso-melozio.jpg",
-          "image_alt": "A Melozio pod sleeve on top of the Nespresso Vertuo machine, with a tin of used Melozio pods beside it"
+          "image_alt": "A Melozio pod sleeve on top of the Nespresso Vertuo machine, with a tin of used Melozio pods beside it",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "Nespresso Vertuo coffee machine",
@@ -207,9 +216,10 @@
         {
           "name": "Nespresso Aeroccino milk frother",
           "note": "Heats and froths milk for a latte at home.",
-          "link": "",
+          "link": "https://www.amazon.com/dp/B06XHWQJKN?tag=cookingfor01d-20",
           "image": "nespresso-aeroccino.jpg",
-          "image_alt": "The black Nespresso Aeroccino milk frother beside the coffee machine"
+          "image_alt": "The black Nespresso Aeroccino milk frother beside the coffee machine",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "Cadbury hot chocolate",
@@ -226,8 +236,9 @@
         {
           "name": "Scotch-Brite Zero Scratch scrub sponges",
           "note": "Safe on the nonstick pan, so it stays nonstick.",
-          "link": "",
-          "image": ""
+          "link": "https://www.amazon.com/dp/B0043P0GRA?tag=cookingfor01d-20",
+          "image": "",
+          "link_label": "Shop on Amazon"
         }
       ],
       "icon": "sponge"
@@ -238,14 +249,16 @@
         {
           "name": "Redbarn Bully Slices dog treats",
           "note": "Long-lasting chews the dog works on for a while.",
-          "link": "",
-          "image": ""
+          "link": "https://www.amazon.com/dp/B01IO8K4FA?tag=cookingfor01d-20",
+          "image": "",
+          "link_label": "Shop on Amazon"
         },
         {
           "name": "ZuPreem Smart Selects for macaws and cockatoos",
           "note": "Pellet and seed blend for our big bird.",
-          "link": "",
-          "image": ""
+          "link": "https://www.amazon.com/dp/B00KOWFYUU?tag=cookingfor01d-20",
+          "image": "",
+          "link_label": "Shop on Amazon"
         }
       ],
       "icon": "paw"
