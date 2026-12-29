@@ -67,7 +67,8 @@
           "name": "CXINYI 16 oz olive oil sprayer and pourer",
           "note": "Mists a thin coat or pours a real glug, from one green glass bottle.",
           "link": "",
-          "image": ""
+          "image": "cxinyi-oil-sprayer.jpg",
+          "image_alt": "The green glass CXINYI oil sprayer with its black top"
         },
         {
           "name": "Baderke skinny spurtles, acacia, 2 pack",
@@ -80,6 +81,13 @@
           "note": "The striped aprons you see on the show, with two front pockets.",
           "link": "",
           "image": ""
+        },
+        {
+          "name": "Kraus bamboo cutting board",
+          "note": "A big bamboo board with a groove around the edge to catch juices.",
+          "link": "",
+          "image": "kraus-cutting-board.jpg",
+          "image_alt": "The Kraus bamboo cutting board standing behind the coffee machine"
         }
       ],
       "icon": "tool"
@@ -97,6 +105,66 @@
       "icon": "bowl"
     },
     {
+      "name": "Appliances",
+      "icon": "oven",
+      "items": [
+        {
+          "name": "NuWave Bravo XL air fryer and oven",
+          "note": "A countertop oven that air fries, toasts, bakes and sears.",
+          "link": "",
+          "image": "nuwave-bravo-xl.jpg",
+          "image_alt": "The stainless NuWave Bravo XL air fryer and oven on a counter"
+        }
+      ]
+    },
+    {
+      "name": "Pantry",
+      "icon": "bottle",
+      "items": [
+        {
+          "name": "Shaoxing cooking wine",
+          "note": "The Chinese rice wine that finishes the stir fry in Episode 1.",
+          "link": "",
+          "image": "shaoxing-cooking-wine.jpg",
+          "image_alt": "A bottle of Shaoxing cooking wine with a red label"
+        }
+      ]
+    },
+    {
+      "name": "Coffee and cocoa",
+      "icon": "home",
+      "items": [
+        {
+          "name": "Nespresso Vertuo Melozio pods",
+          "note": "The everyday medium roast in our Vertuo machine.",
+          "link": "",
+          "image": "nespresso-melozio.jpg",
+          "image_alt": "A Melozio pod sleeve on top of the Nespresso Vertuo machine, with a tin of used Melozio pods beside it"
+        },
+        {
+          "name": "Nespresso Vertuo coffee machine",
+          "note": "The Vertuo machine that brews the Melozio pods, one cup at a time.",
+          "link": "",
+          "image": "nespresso-vertuo-machine.jpg",
+          "image_alt": "The Nespresso Vertuo machine with a sleeve of Melozio pods on top"
+        },
+        {
+          "name": "Nespresso Aeroccino milk frother",
+          "note": "Heats and froths milk for a latte at home.",
+          "link": "",
+          "image": "nespresso-aeroccino.jpg",
+          "image_alt": "The black Nespresso Aeroccino milk frother beside the coffee machine"
+        },
+        {
+          "name": "Cadbury hot chocolate",
+          "note": "Cadbury's original drinking chocolate, stirred into hot milk.",
+          "link": "",
+          "image": "cadbury-hot-chocolate.jpg",
+          "image_alt": "A tin of Cadbury hot chocolate on a cream plate"
+        }
+      ]
+    },
+    {
       "name": "Around the house",
       "items": [
         {
@@ -104,16 +172,9 @@
           "note": "Safe on the nonstick pan, so it stays nonstick.",
           "link": "",
           "image": ""
-        },
-        {
-          "name": "Nespresso Vertuo Melozio pods",
-          "note": "The everyday medium roast in our Vertuo machine.",
-          "link": "",
-          "image": "nespresso-melozio.jpg",
-          "image_alt": "A Melozio pod sleeve on top of the Nespresso Vertuo machine, with a tin of used Melozio pods beside it"
         }
       ],
-      "icon": "home"
+      "icon": "sponge"
     },
     {
       "name": "For the pets",

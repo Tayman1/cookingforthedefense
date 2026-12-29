@@ -111,6 +111,9 @@ ICONS = {
     "tool": '<path d="M20 8v20"/><path d="M14 8v12a6 6 0 0012 0V8"/><path d="M20 28v28"/><path d="M44 8c-6 6-6 16 0 20v28"/>',
     "bowl": '<path d="M8 28h48c0 14-10 22-24 22S8 42 8 28z"/><path d="M22 56h20"/>',
     "home": '<path d="M12 22h30v18a10 10 0 01-10 10h-10a10 10 0 01-10-10z"/><path d="M42 26h4a6 6 0 010 12h-4"/><path d="M20 8c-2 4 2 6 0 10M30 8c-2 4 2 6 0 10"/>',
+    "sponge": '<rect x="10" y="20" width="44" height="26" rx="6"/><path d="M10 30h44"/>',
+    "bottle": '<path d="M27 8h10v10l5 8v28a4 4 0 01-4 4H26a4 4 0 01-4-4V26l5-8z"/><path d="M22 34h20"/>',
+    "oven": '<rect x="8" y="14" width="48" height="36" rx="4"/><rect x="14" y="20" width="26" height="24" rx="2"/><path d="M48 22v2M48 32v2M48 42v2"/>',
     "paw": '<circle cx="32" cy="40" r="10"/><circle cx="16" cy="26" r="5"/><circle cx="26" cy="16" r="5"/><circle cx="38" cy="16" r="5"/><circle cx="48" cy="26" r="5"/>',
 }
 
