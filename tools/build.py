@@ -138,7 +138,10 @@ def gear_page(site, gear):
                          f'<p>{e(i["note"])}</p>{btn}</div></li>')
         sections.append(f'<section class="shelf-group" id="{slugify(g["name"])}"><h2>{e(g["name"])}</h2>'
                         f'<ul class="shelf">{"".join(cards)}</ul></section>')
-    disc = f'<p class="disclosure">{e(gear["disclosure"])}</p>' if any_link else ""
+    amazon = any(re.search(r"(^|[./])(amazon\.com|amzn\.to)(/|$)", re.sub(r"^https?://", "", i.get("link", "")).split("?")[0])
+                 for g in gear["groups"] for i in g["items"])
+    disc_text = gear["disclosure"] + (" As an Amazon Associate I earn from qualifying purchases." if amazon else "")
+    disc = f'<p class="disclosure">{e(disc_text)}</p>' if any_link else ""
     body = f"""<article class="gear-page">
 <header class="shelf-head">
 <p class="kicker">Exhibit A</p>
