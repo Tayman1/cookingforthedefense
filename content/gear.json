@@ -109,6 +109,20 @@
       "icon": "oven",
       "items": [
         {
+          "name": "Thermador gas range",
+          "note": "The six-burner gas range and oven in our kitchen.",
+          "link": "",
+          "image": "thermador-range.jpg",
+          "image_alt": "The stainless Thermador gas range with the SENSARTE pan on a burner"
+        },
+        {
+          "name": "Thermador French door refrigerator",
+          "note": "A stainless French door fridge with the freezer drawer below.",
+          "link": "",
+          "image": "thermador-refrigerator.jpg",
+          "image_alt": "The doors of the stainless Thermador French door refrigerator"
+        },
+        {
           "name": "NuWave Bravo XL air fryer and oven",
           "note": "A countertop oven that air fries, toasts, bakes and sears.",
           "link": "",
@@ -121,6 +135,13 @@
           "link": "",
           "image": "cosori-glass-kettle.jpg",
           "image_alt": "The Cosori glass electric kettle on a white counter"
+        },
+        {
+          "name": "LG countertop microwave",
+          "note": "A black and stainless microwave with sensor cook and sensor reheat buttons.",
+          "link": "",
+          "image": "lg-microwave.jpg",
+          "image_alt": "The black and stainless LG microwave on a white counter"
         }
       ]
     },
@@ -148,6 +169,20 @@
           "link": "",
           "image": "gefen-green-olives.jpg",
           "image_alt": "A can of Gefen pitted green olives on a black counter"
+        },
+        {
+          "name": "Kirkland Signature organic maple syrup",
+          "note": "Pure grade A amber maple syrup in a big 1 liter jug.",
+          "link": "",
+          "image": "kirkland-maple-syrup.jpg",
+          "image_alt": "A jug of Kirkland Signature organic maple syrup on a black counter"
+        },
+        {
+          "name": "Osem spicy crouton sticks",
+          "note": "Small crunchy wheat sticks with a little heat, for soups and salads.",
+          "link": "",
+          "image": "osem-crouton-sticks.jpg",
+          "image_alt": "A jar of Osem spicy crouton sticks on a black counter"
         }
       ]
     },
