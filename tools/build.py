@@ -26,7 +26,7 @@ def fmt_item(text):
     return e(text).replace("*", '<span class="est" title="Estimate from the video">*</span>')
 
 
-def page(site, title, desc, body, depth, og_image=None, og_path="", extra_head="", up=None):
+def page(site, title, desc, body, depth, og_image=None, og_path="", extra_head="", up=None, csp=""):
     base = site.get("base_url", "").rstrip("/")
     if up is None:
         up = "../" * depth
@@ -43,7 +43,7 @@ def page(site, title, desc, body, depth, og_image=None, og_path="", extra_head="
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; {csp}style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -118,6 +118,10 @@ ICONS = {
 }
 
 
+SPEAKER = ('<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="cone" d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>'
+           '<path class="wave" d="M15 9a4 4 0 010 6M17.5 6.5a7.7 7.7 0 010 11"/></svg>')
+
+
 def gear_page(site, gear):
     any_link = any(i.get("link") for g in gear["groups"] for i in g["items"])
     nav = "".join(f'<a href="#{slugify(g["name"])}">{e(g["name"])}</a>' for g in gear["groups"])
@@ -134,7 +138,16 @@ def gear_page(site, gear):
                        f'{ICONS.get(g.get("icon", ""), "")}</svg></div>')
             btn = (f'<a class="shelf-btn" href="{e(i["link"])}" rel="sponsored noopener">{e(i.get("link_label", "See it"))}</a>'
                    if i.get("link") else "")
-            cards.append(f'<li class="shelf-card">{pic}<div class="shelf-body"><h3>{e(i["name"])}</h3>'
+            name = e(i["name"])
+            if i.get("say"):
+                # A button beside the brand that plays how to say it (assets/say.js).
+                brand = e(i["brand"])
+                # Keep the button on the same line as the brand's last word.
+                head, last = re.fullmatch(r"(.*[ -])?([^ -]+)", i["brand"]).groups()
+                name = (f'{e(head or "")}<span class="say-wrap">{e(last)}<button class="say" type="button" data-say="say/{e(i["say"])}" '
+                        f'aria-label="Hear how to say {brand}" title="Hear how to say {brand}" hidden>{SPEAKER}</button></span>'
+                        + e(i["name"][len(i["brand"]):]))
+            cards.append(f'<li class="shelf-card">{pic}<div class="shelf-body"><h3>{name}</h3>'
                          f'<p>{e(i["note"])}</p>{btn}</div></li>')
         sections.append(f'<section class="shelf-group" id="{slugify(g["name"])}"><h2>{e(g["name"])}</h2>'
                         f'<ul class="shelf">{"".join(cards)}</ul></section>')
@@ -153,7 +166,9 @@ def gear_page(site, gear):
 {''.join(sections)}
 <p class="back"><a href="../index.html">&larr; All episodes</a></p>
 </article>"""
-    return page(site, f"{gear['title']} | {site['title']}", gear["intro"], body, 1, og_path="what-i-use/")
+    return page(site, f"{gear['title']} | {site['title']}", gear["intro"], body, 1, og_path="what-i-use/",
+                extra_head='<script src="../assets/say.js" defer></script>\n' if any(i.get("say") for g in gear["groups"] for i in g["items"]) else "",
+                csp="media-src 'self'; script-src 'self'; ")
 
 
 def slugify(text):
@@ -201,6 +216,11 @@ def main():
                     if not re.fullmatch(r"[a-z0-9-]+\.(jpg|png|webp)", it["image"]):
                         raise SystemExit(f"bad image name: {it['image']}")
                     shutil.copy(CONTENT / "gear" / it["image"], d / it["image"])
+                if it.get("say"):
+                    if not re.fullmatch(r"[a-z0-9-]+\.mp3", it["say"]) or not it["name"].startswith(it["brand"]):
+                        raise SystemExit(f"bad say or brand: {it['name']}")
+                    (d / "say").mkdir(exist_ok=True)
+                    shutil.copy(CONTENT / "gear" / "say" / it["say"], d / "say" / it["say"])
         (d / "index.html").write_text(gear_page(site, gear))
     base = site.get("base_url", "").rstrip("/")
     home = (base + "/") if base else "/"

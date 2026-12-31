@@ -12,7 +12,9 @@
           "link": "https://www.amazon.com/dp/B0F74SV2DN?tag=cookingfor01d-20",
           "image": "keawell-saute-pan-open.jpg",
           "image_alt": "The KEAWELL stainless sauté pan, seen from above without a lid, on a marble counter",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "KEAWELL",
+          "say": "keawell.mp3"
         },
         {
           "name": "SENSARTE ceramic nonstick frying pan with lid",
@@ -20,7 +22,9 @@
           "link": "https://www.amazon.com/dp/B0CXDPGNP9?tag=cookingfor01d-20",
           "image": "sensarte-pan.jpg",
           "image_alt": "The cream SENSARTE nonstick pan with its glass lid on a marble counter",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "SENSARTE",
+          "say": "sensarte.mp3"
         }
       ],
       "icon": "pan"
@@ -34,7 +38,9 @@
           "link": "https://imarku.net?sca_ref=13040111.rUewz6iWOQXQgQmi",
           "link_label": "Shop imarku",
           "image": "imarku-nakiri.jpg",
-          "image_alt": "The imarku Nakiri, at the top, beside a chef's knife on a cream plate"
+          "image_alt": "The imarku Nakiri, at the top, beside a chef's knife on a cream plate",
+          "brand": "imarku",
+          "say": "imarku.mp3"
         },
         {
           "name": "Huusk bird's beak paring knife",
@@ -42,7 +48,9 @@
           "link": "https://www.amazon.com/dp/B0GZBPG8WG?tag=cookingfor01d-20",
           "image": "huusk-paring-knife.jpg",
           "image_alt": "The Huusk bird's beak paring knife on a cream plate",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "Huusk",
+          "say": "huusk.mp3"
         },
         {
           "name": "imarku chef's knife",
@@ -50,7 +58,9 @@
           "link": "https://imarku.net?sca_ref=13040111.rUewz6iWOQXQgQmi",
           "image": "chefs-knife.jpg",
           "image_alt": "The imarku chef's knife, at the bottom, beside the imarku Nakiri on a cream plate",
-          "link_label": "Shop imarku"
+          "link_label": "Shop imarku",
+          "brand": "imarku",
+          "say": "imarku.mp3"
         }
       ],
       "icon": "knife"
@@ -72,28 +82,36 @@
           "link": "https://www.amazon.com/dp/B0DBRCLGKP?tag=cookingfor01d-20",
           "image": "cxinyi-oil-sprayer.jpg",
           "image_alt": "The green glass CXINYI oil sprayer with its black top",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "CXINYI",
+          "say": "cxinyi.mp3"
         },
         {
           "name": "Baderke skinny spurtles, acacia, 2 pack",
           "note": "Long thin wooden stirrers that reach the corners of a pot without scratching it.",
           "link": "https://www.amazon.com/dp/B0CZLH3V1J?tag=cookingfor01d-20",
           "image": "",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "Baderke",
+          "say": "baderke.mp3"
         },
         {
           "name": "NLUS kitchen aprons, 2 pack",
           "note": "The striped aprons you see on the show, with two front pockets.",
           "link": "https://www.amazon.com/dp/B08F79GXXM?tag=cookingfor01d-20",
           "image": "",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "NLUS",
+          "say": "nlus.mp3"
         },
         {
           "name": "Kraus bamboo cutting board",
           "note": "A big bamboo board with a groove around the edge to catch juices.",
           "link": "",
           "image": "kraus-cutting-board.jpg",
-          "image_alt": "The Kraus bamboo cutting board standing behind the coffee machine"
+          "image_alt": "The Kraus bamboo cutting board standing behind the coffee machine",
+          "brand": "Kraus",
+          "say": "kraus.mp3"
         }
       ],
       "icon": "tool"
@@ -106,7 +124,9 @@
           "note": "Big, deep bowls for soup, ramen, pasta and salad. Microwave and dishwasher safe.",
           "link": "https://www.amazon.com/dp/B0DDTKLNLW?tag=cookingfor01d-20",
           "image": "",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "MALACASA",
+          "say": "malacasa.mp3"
         }
       ],
       "icon": "bowl"
@@ -120,28 +140,36 @@
           "note": "The six-burner gas range and oven in our kitchen.",
           "link": "",
           "image": "thermador-range.jpg",
-          "image_alt": "The stainless Thermador gas range with the SENSARTE pan on a burner"
+          "image_alt": "The stainless Thermador gas range with the SENSARTE pan on a burner",
+          "brand": "Thermador",
+          "say": "thermador.mp3"
         },
         {
           "name": "Thermador French door refrigerator",
           "note": "A stainless French door fridge with the freezer drawer below.",
           "link": "",
           "image": "thermador-refrigerator.jpg",
-          "image_alt": "The doors of the stainless Thermador French door refrigerator"
+          "image_alt": "The doors of the stainless Thermador French door refrigerator",
+          "brand": "Thermador",
+          "say": "thermador.mp3"
         },
         {
           "name": "NuWave Bravo XL air fryer and oven",
           "note": "A countertop oven that air fries, toasts, bakes and sears.",
           "link": "",
           "image": "nuwave-bravo-xl.jpg",
-          "image_alt": "The stainless NuWave Bravo XL air fryer and oven on a counter"
+          "image_alt": "The stainless NuWave Bravo XL air fryer and oven on a counter",
+          "brand": "NuWave",
+          "say": "nuwave.mp3"
         },
         {
           "name": "Cosori glass electric kettle, 1.7 L",
           "note": "A glass kettle with water markings on the side, for tea and quick boiling water.",
           "link": "",
           "image": "cosori-glass-kettle.jpg",
-          "image_alt": "The Cosori glass electric kettle on a white counter"
+          "image_alt": "The Cosori glass electric kettle on a white counter",
+          "brand": "Cosori",
+          "say": "cosori.mp3"
         },
         {
           "name": "LG countertop microwave",
@@ -149,7 +177,9 @@
           "link": "https://www.amazon.com/dp/B0DWJLJHTN?tag=cookingfor01d-20",
           "image": "lg-microwave.jpg",
           "image_alt": "The black and stainless LG microwave on a white counter",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "LG",
+          "say": "lg.mp3"
         }
       ]
     },
@@ -169,28 +199,36 @@
           "note": "Ferrero's hazelnut spread with cocoa.",
           "link": "",
           "image": "nutella.jpg",
-          "image_alt": "A jar of Nutella on a black counter"
+          "image_alt": "A jar of Nutella on a black counter",
+          "brand": "Nutella",
+          "say": "nutella.mp3"
         },
         {
           "name": "Gefen pitted green olives",
           "note": "Pitted green olives in a can, ready for salads and snacks.",
           "link": "",
           "image": "gefen-green-olives.jpg",
-          "image_alt": "A can of Gefen pitted green olives on a black counter"
+          "image_alt": "A can of Gefen pitted green olives on a black counter",
+          "brand": "Gefen",
+          "say": "gefen.mp3"
         },
         {
           "name": "Kirkland Signature organic maple syrup",
           "note": "Pure grade A amber maple syrup in a big 1 liter jug.",
           "link": "",
           "image": "kirkland-maple-syrup.jpg",
-          "image_alt": "A jug of Kirkland Signature organic maple syrup on a black counter"
+          "image_alt": "A jug of Kirkland Signature organic maple syrup on a black counter",
+          "brand": "Kirkland Signature",
+          "say": "kirkland.mp3"
         },
         {
           "name": "Osem spicy crouton sticks",
           "note": "Small crunchy wheat sticks with a little heat, for soups and salads.",
           "link": "",
           "image": "osem-crouton-sticks.jpg",
-          "image_alt": "A jar of Osem spicy crouton sticks on a black counter"
+          "image_alt": "A jar of Osem spicy crouton sticks on a black counter",
+          "brand": "Osem",
+          "say": "osem.mp3"
         },
         {
           "name": "Kewpie deep-roasted sesame dressing and marinade",
@@ -198,7 +236,9 @@
           "link": "https://www.amazon.com/dp/B0F6QSFP7D?tag=cookingfor01d-20",
           "link_label": "Shop on Amazon",
           "image": "kewpie-sesame-dressing.jpg",
-          "image_alt": "A 30 fl oz bottle of Kewpie deep-roasted sesame dressing on a black counter"
+          "image_alt": "A 30 fl oz bottle of Kewpie deep-roasted sesame dressing on a black counter",
+          "brand": "Kewpie",
+          "say": "kewpie.mp3"
         }
       ]
     },
@@ -212,14 +252,18 @@
           "link": "https://www.amazon.com/dp/B0768N9N6M?tag=cookingfor01d-20",
           "image": "nespresso-melozio.jpg",
           "image_alt": "A Melozio pod sleeve on top of the Nespresso Vertuo machine, with a tin of used Melozio pods beside it",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "Nespresso",
+          "say": "nespresso.mp3"
         },
         {
           "name": "Nespresso Vertuo coffee machine",
           "note": "The Vertuo machine that brews the Melozio pods, one cup at a time.",
           "link": "",
           "image": "nespresso-vertuo-machine.jpg",
-          "image_alt": "The Nespresso Vertuo machine with a sleeve of Melozio pods on top"
+          "image_alt": "The Nespresso Vertuo machine with a sleeve of Melozio pods on top",
+          "brand": "Nespresso",
+          "say": "nespresso.mp3"
         },
         {
           "name": "Nespresso Aeroccino milk frother",
@@ -227,14 +271,18 @@
           "link": "https://www.amazon.com/dp/B06XHWQJKN?tag=cookingfor01d-20",
           "image": "nespresso-aeroccino.jpg",
           "image_alt": "The black Nespresso Aeroccino milk frother beside the coffee machine",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "Nespresso",
+          "say": "nespresso.mp3"
         },
         {
           "name": "Cadbury hot chocolate",
           "note": "Cadbury's original drinking chocolate, stirred into hot milk.",
           "link": "",
           "image": "cadbury-hot-chocolate.jpg",
-          "image_alt": "A tin of Cadbury hot chocolate on a cream plate"
+          "image_alt": "A tin of Cadbury hot chocolate on a cream plate",
+          "brand": "Cadbury",
+          "say": "cadbury.mp3"
         }
       ]
     },
@@ -246,7 +294,9 @@
           "note": "Safe on the nonstick pan, so it stays nonstick.",
           "link": "https://www.amazon.com/dp/B0043P0GRA?tag=cookingfor01d-20",
           "image": "",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "Scotch-Brite",
+          "say": "scotch-brite.mp3"
         }
       ],
       "icon": "sponge"
@@ -259,14 +309,18 @@
           "note": "Long-lasting chews the dog works on for a while.",
           "link": "https://www.amazon.com/dp/B01IO8K4FA?tag=cookingfor01d-20",
           "image": "",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "Redbarn",
+          "say": "redbarn.mp3"
         },
         {
           "name": "ZuPreem Smart Selects for macaws and cockatoos",
           "note": "Pellet and seed blend for our big bird.",
           "link": "https://www.amazon.com/dp/B00KOWFYUU?tag=cookingfor01d-20",
           "image": "",
-          "link_label": "Shop on Amazon"
+          "link_label": "Shop on Amazon",
+          "brand": "ZuPreem",
+          "say": "zupreem.mp3"
         }
       ],
       "icon": "paw"

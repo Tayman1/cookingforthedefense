@@ -55,3 +55,11 @@ main:has(.gear-page){max-width:1040px}
 @media (max-width:479px){.shelf{grid-template-columns:1fr 1fr;gap:.7rem}.shelf-body{padding:.7rem .75rem .8rem}.shelf-body h3{font-size:.92rem}.shelf-body p{font-size:.84rem}.shelf-ph svg{width:46px;height:46px}.shelf-btn{font-size:.82rem;padding:.45rem .8rem}}
 @media (min-width:700px){h1{font-size:2.5rem}.cards{grid-template-columns:1fr 1fr}}
 @media print{.top,.foot,.watch,.back,.hero{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}}
+.say-wrap{white-space:nowrap}
+.say{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-13px -7px -13px -4px;padding:0;border:0;background:none;color:var(--red);cursor:pointer;vertical-align:middle;-webkit-tap-highlight-color:transparent}
+.say[hidden]{display:none}
+.say svg{box-sizing:content-box;padding:4px;border-radius:50%;background:#f6ebe3}
+.say .cone{fill:currentColor}
+.say .wave{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.say:hover svg,.say.on svg{background:var(--red);color:#fff}
+.say:focus-visible{outline:3px solid var(--gold);outline-offset:-4px;border-radius:50%}
